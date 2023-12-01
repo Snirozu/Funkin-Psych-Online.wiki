@@ -1,0 +1,13 @@
+# FAQ
+## Playing Questions
+### How do I import a mod to this engine?
+> In the same way as in Psych Engine
+### How can I host the game by myself?
+> Launch the `run-server.bat` batch file that is in the same directory where you launch the game, follow the steps to install the required server components and that should launch the server!
+
+> The other player then should connect to `ws://localhost:2567` (if you're playing locally). If you want to expose the server to the internet or just one person then you can use port forwarding tools like [Hamachi](https://vpn.net/).
+## Compiling Questions
+### "Unexpected ." Exception
+> Update Haxe.
+### "Type not found..." Exception
+> Make sure to install the proper libraries and versions of them. The libraries and their versions are listed in the `hmm.json` file. You can use `hmm install` to install them or manually using HaxeLib command `haxelib install <library> <version>`. Restarting the OS is recommended after installing all of the libraries.
