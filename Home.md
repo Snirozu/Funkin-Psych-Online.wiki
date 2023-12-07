@@ -1,3 +1,6 @@
+# Dev Builds
+* [Psych v0.7](https://nightly.link/Snirozu/Funkin-Psych-Online/workflows/main/main)
+* [Psych v0.6](https://nightly.link/Snirozu/Funkin-Psych-Online-0.6/workflows/main/main)
 # FAQ
 ## Playing Questions
 ### How do I import a mod to this engine?
