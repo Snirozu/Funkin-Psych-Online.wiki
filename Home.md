@@ -10,6 +10,12 @@
 ### How can I host the game by myself?
 > Launch the `run-server.bat` batch file that is in the same directory where you launch the game, follow the steps to install the required server components and that should launch the server!
 
+> VPNs like Hamachi and Ngrok will expose your server outside of the local network.
+### Why do I get blocked from the server?
+> That means the server is down.
+
+> The server is hosted on a free host (render.com) that puts inactive servers to sleep, when someone wakes up the server by sending something to it the server takes about one and a half minutes to launch again. If the server doesn't respond for longer than 3 minutes then probably the hosting is down.
+
 > The other player then should connect to `ws://localhost:2567` (if you're playing locally). If you want to expose the server to the internet or just one person then you can use port forwarding tools like [Hamachi](https://vpn.net/).
 ## Compiling Questions
 ### "Unexpected ." Exception
