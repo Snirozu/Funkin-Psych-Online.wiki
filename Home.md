@@ -22,3 +22,8 @@
 > Update Haxe.
 ### "Type not found..." Exception
 > Make sure to install the proper libraries and versions of them. The libraries and their versions are listed in the `hmm.json` file. You can use `hmm install` to install them or manually using HaxeLib command `haxelib install <library> <version>`. Restarting the OS is recommended after installing all of the libraries.
+
+## API Questions
+### How can I listen and send custom messages to the other player?
+> Declarate 'onMessage(message)' in the Lua script to receive custom messages to the other player.
+> Call 'sendMessage(message)' in the Lua script to send custom messages to the other player.
