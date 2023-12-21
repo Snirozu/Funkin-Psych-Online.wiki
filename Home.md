@@ -25,6 +25,6 @@
 
 ## API Questions
 ### How can I send custom messages and make the other player receive them?
-> Declarate 'onMessage(message)' in the Lua script to receive custom messages from the other player.
+> Declarate 'onMessage(type, message)' in the Lua script to receive custom messages from the other player.
 
-> Call 'sendMessage(message)' in the Lua script to send custom messages to the other player.
+> Call 'sendMessage(type, message)' in the Lua script to send custom messages to the other player.
