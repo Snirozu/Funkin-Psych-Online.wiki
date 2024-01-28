@@ -45,6 +45,8 @@ Instructions: <br>
 Create a new character inside the editor and make two versions of it, the first one should be for opponent and the second one for boyfriend, this second character should have a suffix "-player". <br>
 These two created characters should be placed in the "characters/" directory.
 
+Also there's a video tutorial on how to make a skin: https://www.youtube.com/watch?v=0XT2vKgB-Aw
+
 ## API Questions
 ### How can I send custom messages and make the other player receive them?
 > Declarate 'onMessage(type, message)' in the Lua script to receive custom messages from the other player.
