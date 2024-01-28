@@ -23,8 +23,32 @@
 ### "Type not found..." Exception
 > Make sure to install the proper libraries and versions of them. The libraries and their versions are listed in the `hmm.json` file. You can use `hmm install` to install them or manually using HaxeLib command `haxelib install <library> <version>`. Restarting the OS is recommended after installing all of the libraries.
 
+## Mods
+Mods are basically regular Psych Engine mods, installing them is the same as in vanilla Psych Engine <br>
+They can also be downloaded via the in-game mod downloader
+
+## Installing mods
+The best way is to get them from the in-game downloader, there you can search or download URL's directly and install them to the game! <br>
+Alternatively you can do it the old fashioned way (https://www.youtube.com/watch?v=fHadYFdeYoI) (not recommended!)
+
+## Setting URL's for a mod
+Go to Setup Mods option in Online state and paste the DIRECT download link into the option labeled after that mod <br>
+GDrive, MEGA, MediaFire links will probably not work because they have randomized direct download links! <br>
+Gamebanana mods don't need to have the link to the direct download, only the mod page link ('https://gamebanana.com/mods/479714' will be valid) <br>
+Discord file links will also work and are the best to use
+
+## Skins
+Skins are Psych Engine mods that contain files with custom characters!
+
+### Creating Skins 
+Instructions: <br>
+Create a new character inside the editor and make two versions of it, the first one should be for opponent and the second one for boyfriend, this second character should have a suffix "-player". <br>
+These two created characters should be placed in the "characters/" directory.
+
 ## API Questions
 ### How can I send custom messages and make the other player receive them?
 > Declarate 'onMessage(type, message)' in the Lua script to receive custom messages from the other player.
 
 > Call 'sendMessage(type, message)' in the Lua script to send custom messages to the other player.
+### Where is the list of all Lua API functions?
+https://github.com/Snirozu/Funkin-Psych-Online/blob/main/source/psychlua/FunkinLua.hx#L213
