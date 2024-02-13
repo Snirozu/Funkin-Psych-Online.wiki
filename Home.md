@@ -47,6 +47,21 @@ These two created characters should be placed in the "characters/" directory.
 
 Also there's a video tutorial on how to make a skin: https://www.youtube.com/watch?v=0XT2vKgB-Aw
 
+### Example File Hierarchy
+```
+╚ Psych Online/
+ ╚ mods/
+  ╚ Skin Mod/
+   ╚ characters/
+    ╚ characterName.json
+    ╚ characterName-player.json
+   ╚ images/
+    ╚ characters/
+     ╚ characterImage.png
+     ╚ characterImage.xml
+   ╚ mod_url.txt
+```
+
 ## API Questions
 ### How can I send custom messages and make the other player receive them?
 > Declarate 'onMessage(type, message)' in the Lua script to receive custom messages from the other player.
