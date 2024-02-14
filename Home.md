@@ -34,9 +34,10 @@ Alternatively you can do it the old fashioned way (https://www.youtube.com/watch
 
 ## Setting URL's for a mod
 Go to Setup Mods option in Online state and paste the DIRECT download link into the option labeled after that mod <br>
-GDrive, MEGA, MediaFire links will probably not work because they have randomized direct download links! <br>
+MEGA, MediaFire links will probably not work because they have randomized direct download links! <br>
 Gamebanana mods don't need to have the link to the direct download, only the mod page link ('https://gamebanana.com/mods/479714' will be valid) <br>
-Discord file links will also work and are the best to use
+Discord file links will also work and are the best to use <br>
+Google Drive is also supported but only via OAuth authentication
 
 ## Skins
 Skins are Psych Engine mods that contain files with custom characters!
