@@ -1,5 +1,5 @@
 # Downloads
-| Psych Engine <br> Version | Stable Builds | Dev Builds | Source |
+| Psych Engine <br> Version | Stable Builds | Dev Builds | Source Code |
 |---|---|---|---|
 | 0.7.1h | [GitHub Releases](https://github.com/Snirozu/Funkin-Psych-Online/releases) | [Nightly Link](https://nightly.link/Snirozu/Funkin-Psych-Online/workflows/main/main) | [Github Repository](https://github.com/Snirozu/Funkin-Psych-Online) |
 | 0.6.3 | Dev Builds only | [Nightly Link](https://nightly.link/Snirozu/Funkin-Psych-Online-0.6/workflows/main/main) | [GitHub Repository](https://github.com/Snirozu/Funkin-Psych-Online-0.6) |
