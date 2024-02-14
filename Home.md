@@ -1,6 +1,9 @@
-# Dev Builds
-* [Psych v0.7](https://nightly.link/Snirozu/Funkin-Psych-Online/workflows/main/main)
-* [Psych v0.6](https://nightly.link/Snirozu/Funkin-Psych-Online-0.6/workflows/main/main)
+# Downloads
+| Psych Engine <br> Version | Stable Builds | Dev Builds | Source |
+|---|---|---|---|
+| 0.7.1h | [GitHub Releases](https://github.com/Snirozu/Funkin-Psych-Online/releases) | [Nightly Link](https://nightly.link/Snirozu/Funkin-Psych-Online/workflows/main/main) | [Github Repository](https://github.com/Snirozu/Funkin-Psych-Online) |
+| 0.6.3 | Dev Builds only | [Nightly Link](https://nightly.link/Snirozu/Funkin-Psych-Online-0.6/workflows/main/main) | [GitHub Repository](https://github.com/Snirozu/Funkin-Psych-Online-0.6) |
+
 # FAQ
 ## Playing Questions
 ### How do I import a mod to this engine?
@@ -45,7 +48,10 @@ Instructions: <br>
 Create a new character inside the editor and make two versions of it, the first one should be for opponent and the second one for boyfriend, this second character should have a suffix "-player". <br>
 These two created characters should be placed in the "characters/" directory.
 
-Also there's a video tutorial on how to make a skin: https://www.youtube.com/watch?v=0XT2vKgB-Aw
+<div align="center">
+<b> Also, there's a video tutorial on how to make a skin: <a href="https://www.youtube.com/watch?v=0XT2vKgB-Aw"> https://www.youtube.com/watch?v=0XT2vKgB-Aw </a> <b> <br>
+<a href="https://www.youtube.com/watch?v=0XT2vKgB-Aw"><img src="https://img.youtube.com/vi/0XT2vKgB-Aw/mqdefault.jpg"></a>
+</div>
 
 ### Example File Hierarchy
 ```
