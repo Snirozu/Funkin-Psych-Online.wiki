@@ -2,10 +2,12 @@
 | Psych Engine <br> Version | Stable Builds | Dev Builds | Source Code |
 |---|---|---|---|
 | 0.7.1h | [GitHub Releases](https://github.com/Snirozu/Funkin-Psych-Online/releases) | [Nightly Link](https://nightly.link/Snirozu/Funkin-Psych-Online/workflows/main/main) | [Github Repository](https://github.com/Snirozu/Funkin-Psych-Online) |
-| 0.6.3 | Dev Builds only | [Nightly Link](https://nightly.link/Snirozu/Funkin-Psych-Online-0.6/workflows/main/main) | [GitHub Repository](https://github.com/Snirozu/Funkin-Psych-Online-0.6) |
 
 # FAQ
 ## Playing Questions
+### When downloading a mod from the host the mod re-downloads again and doesn't get recognized by the game!
+> Check if the host has the same chart path and data and mod directory name
+> Host should re-verify the mod in the mods menu, this also should fix this issue
 ### How do I import a mod to this engine?
 > In the same way as in Psych Engine
 #### Can I use EXEcutable mods?
