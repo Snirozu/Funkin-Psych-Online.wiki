@@ -73,83 +73,83 @@ These two created characters should be placed in the "characters/" directory.
 ### Documentation
 * `sendMessage(type, message)`
 
-Sends a message to the other player. <br>
+> Sends a message to the other player. <br>
 These can be received by using the `onMessage(type, message)` Lua event.
 * `playsAsBF()`
 
-Checks whatever or not you play as the Player (Boyfriend)
+> Checks whether or not you play as the Player (Boyfriend)
 * `isRoomOwner()`
 
-Checks whatever or not you are the Owner of the current room
+> Checks whether or not you are the Owner of the current room
 * `hasRoomPerms()`
 
-Checks whatever or not you have Host permissions
+> Checks whether or not you have Host permissions
 * `isRoomConnected()`
 
-Checks whatever or not you are connected to a room
+> Checks whether or not you are connected to a room
 * `getStateSong()`
 
-Returns the name of the current song, set by a Host
+> Returns the name of the current song, set by a Host
 * `getStateFolder()`
 
-Returns the folder for the current song.
+> Returns the folder for the current song.
 * `getStateDiff()`
 
-Returns the difficulty of the current song.
+> Returns the difficulty of the current song.
 * `getStateModDir()`
 
-Returns the folder of the currently selected Mod
+> Returns the folder of the currently selected Mod
 * `getStateModURL()`
 
-Returns the URL for the currently selected Mod
+> Returns the URL for the currently selected Mod
 * `getStateIsPrivate()`
 
-Checks whether or not the current room is publicly listed.
+> Checks whether or not the current room is publicly listed.
 * `getStateIsStarted()`
 
-Checks if the game has started.
+> Checks if the game has started.
 * `isSwapSides()`
 
-Checks if the sides are swapped, (you probably should use `playsAsBF()` instead)
+> Checks if the sides are swapped, (you probably should use `playsAsBF()` instead)
 * `isAnarchyMode()`
 
-Checks if the Anarchy Mode is enabled
+> Checks if the Anarchy Mode is enabled
 * `getPlayerScore(player:Int)`
 
-Returns Player `1`/`2` score.
+> Returns Player `1`/`2` score.
 * `getPlayerMisses(player:Int)`
 
-Returns Player `1`/`2` misses.
+> Returns Player `1`/`2` misses.
 * `getPlayerSicks(player:Int)`
 
-Returns Player `1`/`2` sicks.
+> Returns Player `1`/`2` sicks.
 * `getPlayerGoods(player:Int)`
 
-Returns Player `1`/`2` goods.
+> Returns Player `1`/`2` goods.
 * `getPlayerBads(player:Int)`
 
-Returns Player `1`/`2` bads.
+> Returns Player `1`/`2` bads.
 * `getPlayerShits(player:Int)`
 
-Returns Player `1`/`2` shits.
+> Returns Player `1`/`2` shits.
 * `getPlayerName(player:Int)`
 
-Returns Player `1`/`2` name.
+> Returns Player `1`/`2` name.
 * `getPlayerHasLoaded(player:Int)`
 
-Checks if Player `1`/`2` is ready.
+> Checks if Player `1`/`2` is ready.
 * `getPlayerHasEnded(player:Int)`
 
-Checks if Player `1`/`2` has ended the song.
+> Checks if Player `1`/`2` has ended the song.
 * `getPlayerPing(player:Int)`
 
-Returns Player `1`/`2` ping in milliseconds.
+> Returns Player `1`/`2` ping in milliseconds.
 * `getPlayerSkinMod(player:Int)`
 
-Returns Player `1`/`2` skin mod folder.
+> Returns Player `1`/`2` skin mod folder.
 * `getPlayerSkinName(player:Int)`
 
-Returns Player `1`/`2` skin character name.
+> Returns Player `1`/`2` skin character name.
 * `getPlayerSkinURL(player:Int)`
 
-Returns Player `1`/`2` skin mod URL.
+> Returns Player `1`/`2` skin mod URL.
