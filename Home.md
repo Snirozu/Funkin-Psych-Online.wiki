@@ -114,6 +114,8 @@ These can be received by using the `onMessage(type, message)` Lua event.
 * `isAnarchyMode()`
 
 > Checks if the Anarchy Mode is enabled
+
+⚠ Below are Player related functions, Player 1 is always the Host, and Player 2 is the Joining player.
 * `getPlayerScore(player:Int)`
 
 > Returns Player `1`/`2` score.
