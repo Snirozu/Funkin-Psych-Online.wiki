@@ -47,12 +47,21 @@ Create a new character inside the editor and make two versions of it, the first 
 ⚠ **Important:** The Opponent character should be named after your skin and The Player character should have the suffix "-player" after its name. <br>
 These two created characters should be placed in the "characters/" directory.
 
-⚠ **Important:** To make your skin available for other people, upload a zip file with your skin mod-pack inside of it somewhere like Discord or Google Drive, then redownload your skin from the Mod Downloader menu by pasting the URL of that uploaded zip file.
+⚠ **Important:** To make your skin available for other people, upload a zip file with your skin mod-pack inside of it to some [cloud service](#upload-sites), then redownload your skin from the Mod Downloader menu by pasting the URL of that uploaded zip file.
 
 <div align="center">
 <b> Also, there's a video tutorial on how to make a skin: <a href="https://www.youtube.com/watch?v=0XT2vKgB-Aw"> https://www.youtube.com/watch?v=0XT2vKgB-Aw </a> <b> <br>
 <a href="https://www.youtube.com/watch?v=0XT2vKgB-Aw"><img src="https://img.youtube.com/vi/0XT2vKgB-Aw/mqdefault.jpg"></a>
 </div>
+
+### Upload Sites
+#### Recommended
+* [**Google Drive**](https://drive.google.com/drive/) (Downloads from GDrive are always really fast, so this is the best to use!)
+* [**Newgrounds Dumping Grounds**](https://www.newgrounds.com/dump/)
+* [**Catbox**](https://catbox.moe/)
+#### **Not** Recommended _(or will not work)_
+* **Discord** - Discord attachments can expire.
+* **[GameBanana](https://gamebanana.com/)** - Depending on the server's mood, the download speed can sometimes be slow or decent.
 
 ### The File Hierarchy should look like this.
 ```
