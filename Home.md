@@ -61,7 +61,7 @@ These two created characters should be placed in the "characters/" directory.
 * [**Catbox**](https://catbox.moe/)
 #### **Not** Recommended _(or will not work)_
 * **Discord** - Discord attachments can expire.
-* **[GameBanana](https://gamebanana.com/)** - Depending on the server's mood, the download speed can sometimes be slow or decent.
+* **[GameBanana](https://gamebanana.com/)** - Depending on the server's mood, the download speed can sometimes be slow or decent. If you do upload your skin there please do it only with assets that you've created.
 
 ### The File Hierarchy should look like this.
 ```
