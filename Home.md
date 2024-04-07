@@ -54,7 +54,7 @@ Create a new character inside the editor and make two versions of it, the first 
 ⚠ **Important:** The Opponent character should be named after your skin and The Player character should have the suffix "-player" after its name. <br>
 These two created characters should be placed in the "characters/" directory.
 
-⚠ **Important:** To make your skin available for other people, upload a zip file with your skin mod-pack inside of it to some [cloud service](#upload-sites), then redownload your skin from the Mod Downloader menu by pasting the URL of that uploaded zip file.
+⚠ **Important:** To make your skin available for other people, upload a zip file with your skin mod-pack inside of it to some [cloud storage service](#upload-sites), then redownload your skin from the Mod Downloader menu by pasting the URL of that uploaded zip file.
 
 <div align="center">
 <b> Also, there's a video tutorial on how to make a skin: <a href="https://www.youtube.com/watch?v=0XT2vKgB-Aw"> https://www.youtube.com/watch?v=0XT2vKgB-Aw </a> <b> <br>
