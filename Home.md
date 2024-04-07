@@ -32,11 +32,18 @@ Mods are regular Psych Engine mods with a `mod_url.txt` which tells the other pl
 The best way is to get them from the in-game downloader, there you can search GameBanana mods or enter URLs into the search bar and install them directly to the game! <br>
 Alternatively, you can do it the old-fashioned way (https://www.youtube.com/watch?v=fHadYFdeYoI) (not recommended!)
 
-## Setting URLs for a mod
+## Setting URLs for a Mod/Skin
 Go to the Setup Mods option in the Online Settings Menu and paste the DIRECT download link into the option labeled after that mod <br>
-MEGA links will probably not work! <br>
-Discord file links will also work and are the best to use <br>
-Google Drive share links are also supported
+MEGA links will probably not work!
+
+### Upload Sites
+#### Recommended
+* [**Google Drive**](https://drive.google.com/drive/) (Downloads from GDrive are always really fast, so this is the best to use!)
+* [**Newgrounds Dumping Grounds**](https://www.newgrounds.com/dump/)
+* [**Catbox**](https://catbox.moe/)
+#### **Not** Recommended _(or will not work)_
+* **Discord** - Discord attachments can expire.
+* **[GameBanana](https://gamebanana.com/)** - Depending on the server's mood, the download speed can sometimes be slow or decent. If you do upload your skin there please do it only with assets that you've created.
 
 ## Skins
 Skins are Psych Engine mods that contain files with custom characters!
@@ -53,15 +60,6 @@ These two created characters should be placed in the "characters/" directory.
 <b> Also, there's a video tutorial on how to make a skin: <a href="https://www.youtube.com/watch?v=0XT2vKgB-Aw"> https://www.youtube.com/watch?v=0XT2vKgB-Aw </a> <b> <br>
 <a href="https://www.youtube.com/watch?v=0XT2vKgB-Aw"><img src="https://img.youtube.com/vi/0XT2vKgB-Aw/mqdefault.jpg"></a>
 </div>
-
-### Upload Sites
-#### Recommended
-* [**Google Drive**](https://drive.google.com/drive/) (Downloads from GDrive are always really fast, so this is the best to use!)
-* [**Newgrounds Dumping Grounds**](https://www.newgrounds.com/dump/)
-* [**Catbox**](https://catbox.moe/)
-#### **Not** Recommended _(or will not work)_
-* **Discord** - Discord attachments can expire.
-* **[GameBanana](https://gamebanana.com/)** - Depending on the server's mood, the download speed can sometimes be slow or decent. If you do upload your skin there please do it only with assets that you've created.
 
 ### The File Hierarchy should look like this.
 ```
