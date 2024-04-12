@@ -52,7 +52,7 @@ Skins are Psych Engine mods that contain files with custom characters!
 #### Instructions: <br>
 Create a new character inside the editor and make two versions of it, the first should be for the Opponent and the second for the Player. <br>
 ⚠ **Important:** The Opponent character should be named after your skin and The Player character should have the suffix "-player" after its name. <br>
-These two created characters should be placed in the "characters/" directory.
+These two created characters should be placed in the "characters/" directory INSIDE of your newly created modpack.
 
 ⚠ **Important:** To make your skin available for other people, upload a zip file with your skin mod-pack inside of it to some [cloud storage service](#upload-sites), then redownload your skin from the Mod Downloader menu by pasting the URL of that uploaded zip file.
 
