@@ -141,6 +141,12 @@ These can be received by using the `onMessage(type, message)` Lua event.
 * `getPlayerShits(player:Int)`
 
 > Returns Player `1`/`2` shits.
+* `getPlayerAccuracy(player:Int)`
+
+> Returns Player `1`/`2` accuracy from `0` to `100`.
+* `getPlayerRating(player:Int)`
+
+> Returns Player `1`/`2` rating.
 * `getPlayerName(player:Int)`
 
 > Returns Player `1`/`2` name.
