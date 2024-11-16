@@ -76,6 +76,13 @@ These two created characters should be placed in the "characters/" directory INS
    ╚ mod_url.txt
 ```
 
+### Results Screen Animations
+* `resultsIdle` for "prepare" animation. (Fallbacks to `idle`)
+* `win` for the winning animation. (Fallbacks to `hey`)
+* `lose` for the winning animation. (Fallbacks to `hurt`)
+* `winLoop` for an animation that plays after the `win` animation.
+* `loseLoop` for an animation that plays after the `lose` animation.
+
 ## Modding API
 ### Documentation
 * `sendMessage(type, message)`
