@@ -83,6 +83,58 @@ These two created characters should be placed in the "characters/" directory INS
 * `winLoop` for an animation that plays after the `win` animation.
 * `loseLoop` for an animation that plays after the `lose` animation.
 
+### Adding Character Mixes
+To add custom mixes to your character, first you need to create a list of songs that you want to overwrite, so to do that, create a `characters_weeks/` folder in your character's mod folder, and then in it, a .json file with the name of your character.
+
+In the `character.json` file write:
+```jsonc
+{
+	"songs": [ // list of songs to overwrite
+		["YOUR SONG NAME", "LIST OF DIFFICULTY NAMES TO OVERLOAD"], // format
+		["Fresh", "Easy,Normal,Hard"], // example use
+		["Dad Battle", "Hard"] // remember not to leave a comma in the last item!
+	]
+}
+```
+
+For reference, this is how Pico's `pico.json` looks: *(as of 0.11.5)*
+```jsonc
+{
+	"songs": [
+		["Bopeebo", "Easy,Normal,Hard"],
+		["Fresh", "Easy,Normal,Hard"],
+		["Dad Battle", "Hard"],
+		["Spookeez", "Easy,Normal,Hard"],
+		["South", "Easy,Normal,Hard"],
+		["Pico", "Easy,Normal,Hard"],
+		["Philly Nice", "Easy,Normal,Hard"],
+		["Blammed", "Easy,Normal,Hard"],
+		["Eggnog", "Easy,Normal,Hard"],
+		["Ugh", "Easy,Normal,Hard"],
+		["Guns", "Easy,Normal,Hard"]
+	]
+}
+```
+
+And now, to add song charts and audios, create a new song like you would do normally in Psych Engine, but after the song name, add a space followed by a prefix of the name of your character. <br>
+So for Pico it will look like this:
+```
+╚ data/
+ ╚ fresh-pico/
+  ╚ events.json
+  ╚ fresh-pico.json
+  ╚ fresh-pico.json
+   ╚ characters/
+    ╚ characterName.json
+    ╚ characterName-player.json
+   ╚ images/
+    ╚ characters/
+     ╚ characterImage.png
+     ╚ characterImage.xml
+   ╚ mod_url.txt
+```
+
+
 ## Modding API
 ### Documentation
 * `sendMessage(type, message)`
