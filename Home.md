@@ -86,7 +86,7 @@ These two created characters should be placed in the "characters/" directory INS
 ### Adding Character Mixes
 To add custom mixes to your character, first you need to create a list of songs that you want to overwrite, so to do that, create a `characters_weeks/` folder in your character's mod folder, and then in it, a .json file with the name of your character.
 
-In the `character.json` file write:
+In the `characters_weeks/character.json` file write:
 ```jsonc
 {
 	"songs": [ // list of songs to overwrite
@@ -97,7 +97,7 @@ In the `character.json` file write:
 }
 ```
 
-For reference, this is how Pico's `pico.json` looks: *(as of 0.11.5)*
+For reference, this is how Pico's `characters_weeks/pico.json` looks: *(as of 0.11.5)*
 ```jsonc
 {
 	"songs": [
@@ -116,7 +116,7 @@ For reference, this is how Pico's `pico.json` looks: *(as of 0.11.5)*
 }
 ```
 
-And now, to add song charts and audios, create new song data files like you would normally do in Psych Engine, but after the song name, add a minus sign followed by a prefix of the name of your character. <br>
+And now, to add song charts and audios, create new song data files like you would normally do in Psych Engine, but after the song name, add a minus sign followed by a prefix of the name of your character. *(ex. "fresh-pico")* <br>
 So for Pico it will look like this:
 ```
 ╚ data/
@@ -131,7 +131,7 @@ So for Pico it will look like this:
   ╚ Voices-Opponent.ogg
   ╚ Voices-Player.ogg
 ```
-(Remember to name your song in the chart data, the same way you would do with song files, but instead of using the minus sign for the prefix, use space, for ex. "Fresh Pico")
+⚠ **Important:** In the chart data, name the songs like the same way you would do with song files, **BUT** instead of using the minus sign before the prefix, use space. *(ex. "Fresh Pico")*
 
 ## Modding API
 ### Documentation
