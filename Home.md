@@ -116,24 +116,22 @@ For reference, this is how Pico's `pico.json` looks: *(as of 0.11.5)*
 }
 ```
 
-And now, to add song charts and audios, create a new song like you would do normally in Psych Engine, but after the song name, add a space followed by a prefix of the name of your character. <br>
+And now, to add song charts and audios, create new song data files like you would normally do in Psych Engine, but after the song name, add a minus sign followed by a prefix of the name of your character. <br>
 So for Pico it will look like this:
 ```
 ╚ data/
  ╚ fresh-pico/
   ╚ events.json
   ╚ fresh-pico.json
-  ╚ fresh-pico.json
-   ╚ characters/
-    ╚ characterName.json
-    ╚ characterName-player.json
-   ╚ images/
-    ╚ characters/
-     ╚ characterImage.png
-     ╚ characterImage.xml
-   ╚ mod_url.txt
+  ╚ fresh-pico-easy.json
+  ╚ fresh-pico-hard.json
+╚ songs/
+ ╚ fresh-pico/
+  ╚ Inst.ogg
+  ╚ Voices-Opponent.ogg
+  ╚ Voices-Player.ogg
 ```
-
+(Remember to name your song in the chart data, the same way you would do with song files, but instead of using the minus sign for the prefix, use space, for ex. "Fresh Pico")
 
 ## Modding API
 ### Documentation
