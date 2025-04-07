@@ -76,12 +76,19 @@ These two created characters should be placed in the "characters/" directory INS
    ╚ mod_url.txt
 ```
 
-### Results Screen Animations
-* `resultsIdle` for "prepare" animation. (Fallbacks to `idle`)
+### Custom Animations!
+#### General
+* `taunt` for skin taunt animation, if ALT is pressed (in some states), the animation becomes `taunt-alt`. (Fallbacks to `hey`)
+#### Results Screen
+* `resultsIdle` for the "prepare" animation. (Fallbacks to `idle`)
 * `win` for the winning animation. (Fallbacks to `hey`)
 * `lose` for the winning animation. (Fallbacks to `hurt`)
+* `tie` for the tie animation. (Fallbacks to `hurt`)
 * `winLoop` for an animation that plays after the `win` animation.
 * `loseLoop` for an animation that plays after the `lose` animation.
+* `tieLoop` for an animation that plays after the `tie` animation.
+#### Skin Select
+* `spawn` for the animation that plays when the "static man" switches to this character.
 
 ### Adding Character Mixes
 To add custom mixes to your character, first you need to create a list of songs that you want to overwrite, so to do that, create a `characters_weeks/` folder in your character's mod folder, and then in it, a .json file with the name of your character.
