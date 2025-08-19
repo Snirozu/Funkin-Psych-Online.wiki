@@ -4,7 +4,10 @@
 | 0.7.1h | [GitHub Releases](https://github.com/Snirozu/Funkin-Psych-Online/releases) | [Nightly Link](https://nightly.link/Snirozu/Funkin-Psych-Online/workflows/main/main) | [Github Repository](https://github.com/Snirozu/Funkin-Psych-Online) |
 
 # FAQ
-## Playing Questions
+Here are the most frequently asked questions!
+<details>
+<summary> Playing Questions </summary>
+
 ### When downloading a mod from the host the mod re-downloads again and doesn't get recognized by the game!
 > Check if the host has the same chart path and data and mod directory name
 
@@ -19,20 +22,26 @@
 > The other player should connect to `ws://localhost:2567` (if you're playing locally). If you want to expose the server to the internet or just one person then you can use port forwarding tools like [Hamachi](https://vpn.net/) or [Ngrok](https://ngrok.com/).
 ### Why do I get blocked from the server? (`*.onrender.com` Server)
 > That means the server is down.
-
 > The server is hosted on a free host (render.com) that puts inactive servers to sleep, when someone wakes up the server by sending something to it the server takes about one and a half minutes to launch again. If the server doesn't respond for longer than 3 minutes then probably the hosting is down.
-## Compiling Questions
+</details>
+<details>
+<summary> Compiling Questions </summary>
+
 ### "Unexpected ." Exception
 > Update Haxe.
 ### "Type not found..." Exception
 > Make sure to install the proper libraries and versions of them. The libraries and their versions are listed in the `hmm.json` file. You can use `hmm install` to install them or manually using HaxeLib command `haxelib install <library> <version>`. Restarting the OS is recommended after installing all of the libraries.
+</details>
 
 ## Mods
 Mods are regular Psych Engine mods with a `mod_url.txt` which tells the other player which URL they should download in order to get that mod!
 The best way is to get them from the in-game downloader, there you can search GameBanana mods or enter URLs into the search bar and install them directly to the game! <br>
 Alternatively, you can do it the old-fashioned way (https://www.youtube.com/watch?v=fHadYFdeYoI) (not recommended!)
 
-## Setting URLs for a Mod/Skin
+<details>
+<summary> Setting URLs for a Mod/Skin </summary>
+
+#### Instructions: <br>
 Go to the Setup Mods option in the Online Settings Menu and paste the DIRECT download link into the option labeled after that mod <br>
 MEGA links will probably not work!
 
@@ -44,11 +53,15 @@ MEGA links will probably not work!
 #### **Not** Recommended _(or will not work)_
 * **Discord** - Discord attachments can expire.
 * **[GameBanana](https://gamebanana.com/)** - Depending on the server's mood, the download speed can sometimes be slow or decent. If you do upload your skin there please do it only with assets that you've created.
+</details>
 
 ## Skins
-Skins are Psych Engine mods that contain files with custom characters!
+Skins are Psych Engine characters that are two character datas for both the Boyfriend's side `character_name-player` and Dad's side `character_name`. <br>
+They can then be bundled in any type of Psych Engine modpack!
 
-### Creating Skins 
+<details>
+<summary> Creating Basic Skin / Psych Character </summary>
+
 #### Instructions: <br>
 Create a new character inside the editor and make two versions of it, the first should be for the Opponent and the second for the Player. <br>
 ⚠ **Important:** The Opponent character should be named after your skin and The Player character should have the suffix "-player" after its name. <br>
@@ -75,8 +88,11 @@ These two created characters should be placed in the "characters/" directory INS
      ╚ characterImage.xml
    ╚ mod_url.txt
 ```
+</details>
 
-### Custom Animations!
+<details>
+<summary> Online Character Animations! </summary>
+
 #### General
 * `taunt` for skin taunt animation, if ALT is pressed (in some states), the animation becomes `taunt-alt`. (Fallbacks to `hey`)
 #### Results Screen
@@ -89,8 +105,12 @@ These two created characters should be placed in the "characters/" directory INS
 * `tieLoop` for an animation that plays after the `tie` animation.
 #### Skin Select
 * `spawn` for the animation that plays when the "static man" switches to this character.
+</details>
 
-### Adding Character Mixes
+<details>
+<summary> Adding Character Mixes </summary>
+
+#### Instructions: <br>
 To add custom mixes to your character, first you need to create a list of songs that you want to overwrite, so to do that, create a `characters_weeks/` folder in your character's mod folder, and then in it, a .json file with the name of your character.
 
 In the `characters_weeks/character.json` file write:
@@ -139,96 +159,131 @@ So for Pico it will look like this:
   ╚ Voices-Player.ogg
 ```
 ⚠ **Important:** In the chart data, name the songs like the same way you would do with song files, **BUT** instead of using the minus sign before the prefix, use space. *(ex. "Fresh Pico")*
+</details>
 
 ## Modding API
-### Documentation
-* `sendMessage(type, message)`
+Here is the documentation for the Psych Online Lua scripting API.
+<details>
+<summary> Methods </summary>
 
-> Sends a message to the other player. <br>
-These can be received by using the `onMessage(type, message)` Lua event.
-* `playsAsBF()`
+#### List: <br>
 
-> Checks whether or not you play as the Player (Boyfriend)
-* `isRoomOwner()`
+* `sendMessage(type:String, message:Dynamic):Void`
 
-> Checks whether or not you are the Owner of the current room
-* `hasRoomPerms()`
+> Broadcasts a custom message to all players.
+
+* `sendMessageTo(toSID:String, type:String, message:Dynamic):Void`
+
+> Send a custom message to a player with `toSID` id.
+
+* `playsAsBF():Bool`
+
+> Checks whether or not you play on the right side.
+
+* `isRoomOwner():Bool`
+
+> Checks whether or not you are the owner of the current room
+
+* `hasRoomPerms():Bool`
 
 > Checks whether or not you have Host permissions
-* `isRoomConnected()`
 
-> Checks whether or not you are connected to a room
-* `getStateSong()`
+* `isRoomConnected():Bool`
+
+> Checks whether or not you are connected to a room <br>
+> Check this for `true` before you use the Online API functions!
+
+* `getStateSong():String`
 
 > Returns the name of the current song, set by a Host
-* `getStateFolder()`
 
-> Returns the folder for the current song.
-* `getStateDiff()`
+* `getRoomState():`[Room](https://github.com/Snirozu/Funkin-Psych-Online/blob/main/source/online/backend/schema/Room.hx)
 
-> Returns the difficulty of the current song.
-* `getStateModDir()`
+> Returns the room state object.
 
-> Returns the folder of the currently selected Mod
-* `getStateModURL()`
+* `listPlayers():Array<String>`
 
-> Returns the URL for the currently selected Mod
-* `getStateIsPrivate()`
+> Returns a list with SIDs of every player.
 
-> Checks whether or not the current room is publicly listed.
-* `getStateIsStarted()`
+* `listPlayersBySide(isBf:Bool):Array<String>`
 
-> Checks if the game has started.
-* `isSwapSides()`
+> Returns a list with SIDs of every player depending on their side.
 
-> Checks if the sides are swapped, (you probably should use `playsAsBF()` instead)
-* `isAnarchyMode()`
+* `getPlayerSelf():`[Person](https://github.com/Snirozu/Funkin-Psych-Online/blob/main/source/online/backend/schema/Person.hx)`->`[Player](https://github.com/Snirozu/Funkin-Psych-Online/blob/main/source/online/backend/schema/Player.hx)
 
-> Checks if the Anarchy Mode is enabled
+> Returns an object that holds information about your player in the room.
 
-⚠ Below are Player related functions, Player 1 is always the Host, and Player 2 is the Joining player.
-* `getPlayerScore(player:Int)`
+* `getPlayerSelfSID():String`
 
-> Returns Player `1`/`2` score.
-* `getPlayerMisses(player:Int)`
+> Returns your room SID
 
-> Returns Player `1`/`2` misses.
-* `getPlayerSicks(player:Int)`
+* `getPlayer(playerSID:String):`[Person](https://github.com/Snirozu/Funkin-Psych-Online/blob/main/source/online/backend/schema/Person.hx)`->`[Player](https://github.com/Snirozu/Funkin-Psych-Online/blob/main/source/online/backend/schema/Player.hx)
 
-> Returns Player `1`/`2` sicks.
-* `getPlayerGoods(player:Int)`
+> Returns an object that holds information about a room player with SID: `playerSID` in the room.
 
-> Returns Player `1`/`2` goods.
-* `getPlayerBads(player:Int)`
+* `getPlayerAccuracy(playerSID:String):Float`
 
-> Returns Player `1`/`2` bads.
-* `getPlayerShits(player:Int)`
+> Returns the note accuracy of a room player, between 0 to 100.
 
-> Returns Player `1`/`2` shits.
-* `getPlayerAccuracy(player:Int)`
+* `getPlayerRating(playerSID:String):String`
 
-> Returns Player `1`/`2` accuracy from `0` to `100`.
-* `getPlayerRating(player:Int)`
+> Returns the full combo rating of a room player.
+</details>
+<details>
+<summary> Events </summary>
 
-> Returns Player `1`/`2` rating.
-* `getPlayerName(player:Int)`
+#### List: <br>
 
-> Returns Player `1`/`2` name.
-* `getPlayerHasLoaded(player:Int)`
+* `onCustomMessage(sid:String, message:Array<2>[type:String, message:Dynamic]):Void`
 
-> Checks if Player `1`/`2` is ready.
-* `getPlayerHasEnded(player:Int)`
+> Called when a player with SID: `sid` sends a custom message to you.
 
-> Checks if Player `1`/`2` has ended the song.
-* `getPlayerPing(player:Int)`
+* `onPlayerPing(sid:Float, ping:Int):Either<Void, FunkinLua.Function_Stop>`
 
-> Returns Player `1`/`2` ping in milliseconds.
-* `getPlayerSkinMod(player:Int)`
+> Called before the score gets updated in your game. <br>
 
-> Returns Player `1`/`2` skin mod folder.
-* `getPlayerSkinName(player:Int)`
+* `onPlayerBotplay(sid:Float, value:Bool):Either<Void, FunkinLua.Function_Stop>`
 
-> Returns Player `1`/`2` skin character name.
-* `getPlayerSkinURL(player:Int)`
+> Called before online botplay text gets displayed in your game. <br>
 
-> Returns Player `1`/`2` skin mod URL.
+* `onPlayerNoteHold(sid:Float, value:Bool):Either<Void, FunkinLua.Function_Stop>`
+
+> Called before `character.noteHold` variable gets updated in your game. <br>
+
+* `onMessageStrumPlay(sid:String, message:Array<3>[anim:String, strumIndex:Int, resetAnim:Bool]):Either<Void, FunkinLua.Function_Stop>`
+
+> Called before your game registers that a player with SID: `sid` plays an animation on some strum note.
+
+* `onMessageCharPlay(sid:String, message:Array<3>[anim:String, gfNote:Bool, specialAnim:Bool]):Either<Void, FunkinLua.Function_Stop>`
+
+> Called before your game registers that a player with SID: `sid` plays an animation on their character.
+
+* `onMessageNoteHit(sid:String, message:Array<3>[time:Float, noteData:Int, isSustainNote:Bool, ?ratingImage:String, ?noteType:String, ?noteIndex:Int, ?mustPress:Bool]):Either<Void, FunkinLua.Function_Stop>`
+
+> Called before your game registers that a player with SID: `sid` hits a note.
+
+* `onMessageNoteMiss(sid:String, message:Array<3>[time:Float, noteData:Int, isSustainNote:Bool]):Either<Void, FunkinLua.Function_Stop>`
+
+> Called before your game registers that a player with SID: `sid` misses a note.
+
+* `onMessageStartSong():Either<Void, FunkinLua.Function_Stop>`
+
+> Called before the game starts the intro countdown.
+
+* `onMessageEndSong():Either<Void, FunkinLua.Function_Stop>`
+
+> Called before the game ends the song.
+
+* `onRecalculateRatingPlayer(sid:String):Either<Void, FunkinLua.Function_Stop>`
+
+> Called before the game recalculates the rating of a player with SID: `sid`.
+
+* `onUpdateScoreTeam(isRight:Bool, miss:Bool):Void`
+
+> Called after the game updates the score text of a team, if Teams Mode is enabled.
+
+* `onUpdateScorePlayer(sid:String, miss:Bool):Void`
+
+> Called after the game updates the score text of a player, if Teams Mode is disabled.
+
+</details>
