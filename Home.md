@@ -1,7 +1,5 @@
-# Psych Online Downloads
-| Stable Builds | Dev Builds |
-|---|---|
-| [Nightly Link](https://nightly.link/Snirozu/Funkin-Psych-Online/workflows/main/main) | [Github Repository](https://github.com/Snirozu/Funkin-Psych-Online) |
+# Dev Build
+The latest dev build can be downloaded from the Nightly Link [here](https://nightly.link/Snirozu/Funkin-Psych-Online/workflows/main/main)!
 
 # FAQ
 Here are the most frequently asked questions!
