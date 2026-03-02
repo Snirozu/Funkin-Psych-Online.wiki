@@ -49,8 +49,10 @@ MEGA links will probably not work!
 * [**Newgrounds Dumping Grounds**](https://www.newgrounds.com/dump/)
 * [**Catbox**](https://catbox.moe/)
 #### **Not** Recommended _(or will not work)_
-* **Discord** - Discord attachments can expire.
-* **[GameBanana](https://gamebanana.com/)** - Depending on the server's mood, the download speed can sometimes be slow or decent. If you do upload your skin there please do it only with assets that you've created.
+* **Discord** - Discord attachments will expire.
+* **[GameBanana](https://gamebanana.com/)** - Depending on the server's mood, the download speed can sometimes be slow or decent. If you do upload your skin there, please do it only with assets that you've created to avoid being banned.
+#### **AVOID**
+* **MediaFire** - While this mod partially supports downloads from this source, they can't be guaranteed to work because the webscraping method is used to fetch the file.
 </details>
 
 ## Skins
@@ -62,8 +64,12 @@ They can then be bundled in any type of Psych Engine modpack!
 
 #### Instructions: <br>
 Create a new character inside the editor and make two versions of it, the first should be for the Opponent and the second for the Player. <br>
-⚠ **Important:** The Opponent character should be named after your skin and The Player character should have the suffix "-player" after its name. <br>
-These two created characters should be placed in the "characters/" directory INSIDE of your newly created modpack.
+
+**Available Suffixes:**
+- Left Side (Dad): `(empty)`, `-left`, `-opponent`
+- Right Side (BF): `-player`, `-right`, `-playable`
+
+⚠ **Important:** These two created characters should be placed in the "characters/" directory INSIDE of your newly created modpack.
 
 ⚠ **Important:** To make your skin available for other people, upload a zip file with your skin mod-pack inside of it to some [cloud storage service](#upload-sites), then redownload your skin from the Mod Downloader menu by pasting the URL of that uploaded zip file.
 
