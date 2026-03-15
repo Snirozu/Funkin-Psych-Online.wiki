@@ -8,7 +8,7 @@ Here are the most frequently asked questions!
 
 ### I can't play the game on my Mac! (The application can't be opened)
 > 1. Go to the Terminal,
-and input this command to it:
+and input this command there:
 `chmod -R 775`
 > 2. Upon entering this command, drag your Psych Online app in to the Terminal application, then press enter. 
 > > 2.1. A popup may show up prompting you to install Rosetta, if it appears, allow it to install.
