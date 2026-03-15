@@ -7,7 +7,7 @@ Here are the most frequently asked questions!
 <summary> Playing Questions </summary>
 
 ### I can't play the game on my Mac! (The application can't be opened)
-> 1. Go to the Terminal,
+> 1. Open up the Terminal,
 and input this command there:
 `chmod -R 775`
 > 2. Upon entering this command, drag your Psych Online app in to the Terminal application, then press enter. 
