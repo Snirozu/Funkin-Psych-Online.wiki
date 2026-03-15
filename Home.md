@@ -6,6 +6,18 @@ Here are the most frequently asked questions!
 <details>
 <summary> Playing Questions </summary>
 
+### I can't play the game on my Mac! (The application can't be opened)
+> 1. Go to the Terminal,
+and input this command to it:
+`chmod -R 775`
+> 2. Upon entering this command, drag your Psych Online app in to the Terminal application, then press enter. 
+> > 2.1. A popup may show up prompting you to install Rosetta, if it appears, allow it to install.
+> 4. Make sure you verify the app in Settings > Privacy & Security. Allow it, wait for the game to load in and open, and you should be good to go!
+
+> ***NOTE: If you have your Psych Online application in the Finder > Downloads and it won't work, try having it be moved on to Applications.***
+
+> *This guide was written by https://twitter.com/noahwrshkhy!*
+
 ### When downloading a mod from the host the mod re-downloads again and doesn't get recognized by the game!
 > Check if the host has the same chart path and data and mod directory name
 
