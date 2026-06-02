@@ -35,6 +35,45 @@ and input this command there:
 > The server is hosted on a free host (render.com) that puts inactive servers to sleep, when someone wakes up the server by sending something to it the server takes about one and a half minutes to launch again. If the server doesn't respond for longer than 3 minutes then probably the hosting is down.
 </details>
 <details>
+<summary> Dev Questions </summary>
+
+### When will the Mobile Port be released?
+> We will be starting to work on it in the summer!
+
+> > But... there are already existing ports??? 
+<details>
+<summary> Well... </summary>
+
+> People who made these ports never reached out to me, and never made a pull request or anything like that so they could contribute their port.
+
+> Well, there was once a port that was approved by me, that port was made by a specific individual (not saying their name because attention), and let's just say they did a very disgusting thing, got outed by many fellow Haxe programmers, got covered by Funkin Crew programmers, and that person got away with everything!
+
+> But what does this have to do with no more official ports?
+
+> I want this code to be owned by me so this shit doesn't happen again.
+</details>
+
+### Will you move to CNE, V-Slice, Nightmare Vision, FPS Plus, Sarv Engine?
+> No... or maybe yeah?
+
+> ...
+
+> Nah, scratch that. 
+
+### WHY IS THIS MOD SO BUGGY!!!???
+> WHY WON'T YOU CONTRIBUTE YOUR OWN FIX?
+
+> But seriously, Psych Online is not my job, I'm doing it for fun and I want it to stay that way.
+
+### When is FPv5?
+> Server-side replay calculations are currently in development, but it became a bit complicated to do so I'm not doing anything for... honestly I don't know what time.
+
+> If you would like to help with it it's on the Psych-Online-Server repo in the admin.ts file.
+
+> Anyway... the answer is idk.
+
+</details>
+<details>
 <summary> Compiling Questions </summary>
 
 ### "Unexpected ." Exception
