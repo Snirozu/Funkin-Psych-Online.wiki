@@ -60,10 +60,17 @@ and input this command there:
 
 > Nah, scratch that. 
 
+### Why Psych Engine and not X?
+> V-Slop; Unstable API, mods break with each new update, very barebone engine in contrast to its funding and the team size that is "working" on it, generally a bad engine as of now.
+> CNE; Is very much not finished yet, sure it is a good engine for what it does but as i've said it's not finished. Once it's going to be in a better state I'll much rather move to it than V-Slice.
+> Any other engine; Its weak popularity.
+> 
+> Psych Engine in comparison to these two is a finished engine requiring a lot less work and merging conflicts, is used in most mods, and the updates didn't break the mods as much as the previous two.
+
 ### WHY IS THIS MOD SO BUGGY!!!???
 > WHY WON'T YOU CONTRIBUTE YOUR OWN FIX?
 
-> But seriously, Psych Online is not my job, I'm doing it for fun and I want it to stay that way.
+> But seriously, Psych Online is not my job, I'm doing it for fun and I want it to stay that way. I try to fix all of the bugs that i can but some are much harder to fix.
 
 ### When is FPv5?
 > Server-side replay calculations are currently in development, but it became a bit complicated to do so I'm not doing anything for... honestly I don't know what time.
